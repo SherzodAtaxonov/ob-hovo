@@ -1,0 +1,32 @@
+body{
+    background-image: url(/fd953b7d382847389f020c7a9bb372e7.jpeg);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    text-align: center; 
+}
+form{
+    margin-top: 150px;
+    color: aliceblue;
+    align-items: center;
+}
+.t{
+    position: relative;
+    bottom: 350px;
+    color: chocolate;
+    font-size: 30px;
+}
+.hiden{
+    display: none;
+}
+.text{
+    margin-top: 50px;
+}
+.rasm{
+    background-color: aliceblue;
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    left: 700px;
+    bottom: 250px;
+}
